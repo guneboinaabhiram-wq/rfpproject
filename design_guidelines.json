@@ -1,0 +1,124 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Archetype 3 (Pastel & Soft) mixed with Neo-Brutalist Contrast",
+  "design_philosophy": "A 'Neo-Brutalist Soft Utility' approach. Blending the Approachability and Optimism of Pastels (Mint, Soft Pink, Butter Yellow) with the stark Authority and Structure of Neo-Brutalism (hard charcoal borders, solid block shadows, geometric shapes). This prevents the SaaS dashboard from feeling like a generic cold tech product, injecting a human, creative, and energetic vibe perfect for a Skill Exchange platform.",
+  "colors": {
+    "background": "#FDFDF9",
+    "foreground": "#0A0A0A",
+    "primary": "#B4F8C8",
+    "primary_foreground": "#0A0A0A",
+    "secondary": "#FFAEBC",
+    "secondary_foreground": "#0A0A0A",
+    "accent": "#FBE7C6",
+    "accent_foreground": "#0A0A0A",
+    "muted": "#E5E5E5",
+    "muted_foreground": "#404040",
+    "border": "#0A0A0A",
+    "card": "#FFFFFF",
+    "card_foreground": "#0A0A0A",
+    "destructive": "#FF3B30",
+    "destructive_foreground": "#FFFFFF",
+    "success": "#34C759"
+  },
+  "typography": {
+    "heading_font": "Work Sans",
+    "body_font": "IBM Plex Sans",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black text-[#0A0A0A]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold text-[#0A0A0A]",
+      "h3": "text-xl sm:text-2xl tracking-tight font-bold text-[#0A0A0A]",
+      "h4": "text-lg sm:text-xl font-semibold text-[#0A0A0A]",
+      "body": "text-base leading-relaxed text-[#0A0A0A]",
+      "body_sm": "text-sm leading-relaxed text-[#404040]",
+      "label": "text-xs font-bold uppercase tracking-[0.2em] text-[#0A0A0A]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous internal padding to prevent text collision with hard borders, geometric alignment, and strict bento grids.",
+    "bento_grid": "MODE B: THE 'CONTROL ROOM' GRID for Dashboard. Tight gap-6. Every widget is a distinct block with solid borders.",
+    "container_padding": "Containers with borders must have internal padding (p-6 or p-8)."
+  },
+  "components_strategy": {
+    "buttons": "Flat background (primary or white), 2px solid #0A0A0A border, shadow-[4px_4px_0px_0px_rgba(10,10,10,1)]. Hover: translate-x-[2px] translate-y-[2px] shadow-[2px_2px_0px_0px_rgba(10,10,10,1)]. Rounded-none or rounded-sm max.",
+    "cards": "Solid #FFFFFF background, 2px solid #0A0A0A border, shadow-[6px_6px_0px_0px_rgba(10,10,10,1)]. Sharp corners.",
+    "inputs": "Shadcn overrides: rounded-none, border-2 border-[#0A0A0A], bg-white, focus:ring-0 focus:border-[#B4F8C8] focus:outline-none.",
+    "navigation": "Solid background (bg-white) with a 2px hard bottom border. Sticky header with z-50. No glassmorphism.",
+    "badges": "bg-secondary text-[#0A0A0A] border-2 border-[#0A0A0A] uppercase text-xs font-bold shadow-[2px_2px_0px_0px_rgba(10,10,10,1)] px-2 py-1.",
+    "icons": "@phosphor-icons/react - Duotone weight to match the playful yet structural aesthetic."
+  },
+  "motion_and_interactions": {
+    "hover_state": "Mechanical, tactile clicks. Interactive elements must translate down/right on hover/active to simulate being pressed into the page, reducing the solid drop-shadow.",
+    "transitions": "transition-all duration-150 ease-out"
+  },
+  "images": {
+    "hero": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/831cd2ba-8eb0-4224-91a7-197005d86190/images/b15366a1d893d03d2547d50601037256904673f2f790c51831f401df936d36cb.png",
+        "category": "hero",
+        "description": "Minimalist neo-brutalist conceptual illustration of abstract human figures exchanging skills. Use in the Landing page hero section."
+      }
+    ],
+    "empty_states": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/831cd2ba-8eb0-4224-91a7-197005d86190/images/5e7293ad58ff6cec66d6fc3e5f7fe4679ae80a6b45cbdceb95a8a01c1461db79.png",
+        "category": "empty_calendar",
+        "description": "Empty calendar grid with a bright yellow smiley face pin. Use when a user has no upcoming sessions."
+      },
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/831cd2ba-8eb0-4224-91a7-197005d86190/images/3cdf225c558f8036d1086688110c1de8bd3f9e0457b7969f20d693d4be116ba3.png",
+        "category": "empty_chat",
+        "description": "Floating speech bubbles in pastel lavender and mint green. Use for an empty inbox or chat state."
+      }
+    ],
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1758600587815-b654d1405e83?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHw0fHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXQlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc3MzExNDg3fDA&ixlib=rb-4.1.0&q=85",
+        "category": "avatar",
+        "description": "Smiling woman with long dark hair. Use for teacher/learner mock profiles."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXQlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc3MzExNDg3fDA&ixlib=rb-4.1.0&q=85",
+        "category": "avatar",
+        "description": "Man in blue crew neck shirt. Use for teacher/learner mock profiles."
+      },
+      {
+        "url": "https://images.pexels.com/photos/3761521/pexels-photo-3761521.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "avatar",
+        "description": "A joyful Asian man laughing. Use for teacher/learner mock profiles."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653198020531-4a15524333e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwcGVyc29uJTIwcG9ydHJhaXQlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc3MzExNDg3fDA&ixlib=rb-4.1.0&q=85",
+        "category": "avatar",
+        "description": "A black and white photo of a smiling man. Use for mock profiles."
+      }
+    ],
+    "collaborations": [
+      {
+        "url": "https://images.unsplash.com/photo-1752650735496-7cf951aef58f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwyfHxwZW9wbGUlMjBjb2xsYWJvcmF0aW5nJTIwbGFwdG9wfGVufDB8fHx8MTc3NzMxMTQ4N3ww&ixlib=rb-4.1.0&q=85",
+        "category": "collaboration",
+        "description": "Two women collaborate at a desk. Use for Community / About sections."
+      },
+      {
+        "url": "https://images.pexels.com/photos/7698800/pexels-photo-7698800.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "collaboration",
+        "description": "Diverse team of professionals working together. Use for Landing Page features."
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast": "Ensure pure black (#0A0A0A) is used on the pastel backgrounds for all typography to pass WCAG AAA.",
+    "focus_states": "All focusable elements must have focus:outline-none focus:ring-4 focus:ring-primary focus:ring-offset-2 focus:border-[#0A0A0A].",
+    "data_testid": "MANDATORY. Every single interactive element (buttons, links, form inputs, dropdowns) MUST include a 'data-testid' attribute using role-based kebab-case naming conventions (e.g., 'login-submit-button', 'teacher-profile-link')."
+  },
+  "instructions_to_main_agent": [
+    "1. Setup fonts: Load 'Work Sans' and 'IBM Plex Sans' via Google Fonts.",
+    "2. Setup icons: Run `yarn add @phosphor-icons/react` and use Duotone style globally.",
+    "3. Tailwind Configuration: Override standard Shadcn variables in global CSS. Specifically, remove rounded corners (use 0px or 2px) and implement the custom Neo-Brutalist solid shadows.",
+    "4. Do NOT use standard soft shadows (shadow-md, shadow-lg, etc.) anywhere. Replace them with solid drop-shadows `box-shadow: 4px 4px 0px 0px #0A0A0A` for cards/buttons.",
+    "5. Do not use Inter or any default Sans fonts. Apply 'Work Sans' to headings and 'IBM Plex Sans' to body text.",
+    "6. Layout: For the main dashboard, implement a side-navigation (with a solid 2px right border) and a top header (with a solid 2px bottom border). Both should have a white background.",
+    "7. Forms/Inputs: Override shadcn input components to have a 2px black border and no border radius. Ensure a strong solid focus state.",
+    "8. Exclusively use the images provided in the 'images' object above. Do not introduce generic placeholder services.",
+    "9. Test IDs: Ensure `data-testid` is heavily utilized across the entire application for QA reliability."
+  ]
+}

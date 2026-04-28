@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: 50 33% 98%;
+    --foreground: 0 0% 4%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 4%;
+    --primary: 137 80% 84%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 350 100% 84%;
+    --secondary-foreground: 0 0% 4%;
+    --accent: 36 92% 88%;
+    --accent-foreground: 0 0% 4%;
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 25%;
+    --destructive: 4 100% 59%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 4%;
+    --input: 0 0% 4%;
+    --ring: 137 80% 84%;
+    --radius: 0px;
+}
+
+* {
+    @apply border-border;
+}
+
+html, body {
+    margin: 0;
+    background: #FDFDF9;
+    color: #0A0A0A;
+    font-family: 'IBM Plex Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-image:
+        radial-gradient(circle at 1px 1px, rgba(10, 10, 10, 0.08) 1px, transparent 0);
+    background-size: 24px 24px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Work Sans', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Neo-Brutalist utilities */
+.brut {
+    border: 2px solid #0A0A0A;
+    box-shadow: 6px 6px 0px 0px #0A0A0A;
+    background: #FFFFFF;
+}
+.brut-sm {
+    border: 2px solid #0A0A0A;
+    box-shadow: 4px 4px 0px 0px #0A0A0A;
+    background: #FFFFFF;
+}
+.brut-tag {
+    border: 2px solid #0A0A0A;
+    box-shadow: 2px 2px 0px 0px #0A0A0A;
+    background: #FFFFFF;
+}
+.brut-press {
+    transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.brut-press:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px #0A0A0A !important;
+}
+.brut-press:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px 0px #0A0A0A !important;
+}
+
+.brut-input {
+    border: 2px solid #0A0A0A !important;
+    border-radius: 0 !important;
+    background: #FFFFFF !important;
+    color: #0A0A0A !important;
+    box-shadow: none !important;
+    height: 44px;
+    padding: 0 14px;
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+.brut-input:focus {
+    outline: none !important;
+    box-shadow: 4px 4px 0px 0px #0A0A0A !important;
+    border-color: #0A0A0A !important;
+}
+
+.label-tag {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+::selection {
+    background: #B4F8C8;
+    color: #0A0A0A;
+}
